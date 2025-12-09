@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>FAQ - Pertanyaan Umum</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        .faq-item {
+            text-align: left;
+            margin-bottom: 20px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 10px;
+        }
+        .faq-item h3 {
+            color: #007bff;
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">FileShare Pro</div>
+            <ul>
+                <li><a href="{{ url_for('index') }}">Beranda</a></li>
+                <li><a href="{{ url_for('about') }}">Tentang Kami</a></li>
+                <li><a href="{{ url_for('faq') }}">FAQ</a></li>
+                <li><a href="{{ url_for('support') }}">Dukungan</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container" style="text-align: left;">
+        <h1>Pertanyaan Umum (FAQ)</h1>
+        
+        <div class="faq-item">
+            <h3>Bagaimana cara mengunggah file?</h3>
+            <p>Di halaman utama, pilih file melalui kolom unggah, lalu klik "Mulai Unggah". Setelah proses selesai, Anda akan menerima tautan berbagi.</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>Berapa batas ukuran file yang dapat diunggah?</h3>
+            <p>Saat ini, batas ukuran maksimal adalah 100 MB per file.</p>
+        </div>
+        
+        <div class="faq-item">
+            <h3>Apakah saya perlu mendaftar untuk menggunakan layanan ini?</h3>
+            <p>Tidak, layanan kami dapat digunakan sepenuhnya tanpa perlu registrasi akun.</p>
+        </div>
+        
+        <div class="faq-item">
+            <h3>Bagaimana cara melihat pratinjau foto atau video?</h3>
+            <p>Jika Anda berbagi tautan media (JPG, PNG, MP4, dll.), tautan tersebut akan otomatis mengarahkan ke halaman pratinjau yang memungkinkan Anda melihat atau memutar media langsung di peramban.</p>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2024 FileShare Pro.</p>
+        <p><a href="{{ url_for('privacy') }}">Kebijakan Privasi</a> | <a href="mailto:juandaary8@gmail.com">Kontak Kami</a></p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Informasi Unduhan: {{ file_info.name }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">FileShare Pro</div>
+            <ul>
+                <li><a href="{{ url_for('index') }}">Beranda</a></li>
+                <li><a href="{{ url_for('about') }}">Tentang Kami</a></li>
+                <li><a href="{{ url_for('faq') }}">FAQ</a></li>
+                <li><a href="{{ url_for('support') }}">Dukungan</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1>Berkas Siap Diunduh</h1>
+        <p>File ini tidak memiliki pratinjau, silakan unduh untuk melihat isinya.</p>
+        <div class="file-details">
+            <h2>Detail Berkas</h2>
+            <p><strong>Nama Berkas:</strong> {{ file_info.name }}</p>
+            <p><strong>Ukuran:</strong> {{ file_info.size }}</p>
+            <p><strong>Diunggah Pada:</strong> {{ file_info.uploaded_at }}</p>
+            <hr>
+            <a href="{{ file_info.download_url }}" class="download-button">
+                <button style="background-color: #28a745;">UNDUH SEKARANG</button>
+            </a>
+            <p class="warning" style="color: #dc3545;">Pastikan Anda memiliki izin untuk mengunduh berkas ini.</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 FileShare Pro.</p>
+        <p><a href="{{ url_for('privacy') }}">Kebijakan Privasi</a> | <a href="mailto:juandaary8@gmail.com">Kontak Kami</a></p>
+    </footer>
+</body>
+</html>

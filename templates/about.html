@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Tentang Kami - FileShare Pro</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">FileShare Pro</div>
+            <ul>
+                <li><a href="{{ url_for('index') }}">Beranda</a></li>
+                <li><a href="{{ url_for('about') }}">Tentang Kami</a></li>
+                <li><a href="{{ url_for('faq') }}">FAQ</a></li>
+                <li><a href="{{ url_for('support') }}">Dukungan</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container" style="text-align: left;">
+        <h1>Tentang Kami</h1>
+        <p>FileShare Pro adalah platform berbagi berkas digital yang didedikasikan untuk menyediakan solusi penyimpanan dan pembagian data yang cepat, aman, dan mudah diakses. Kami percaya bahwa berbagi informasi seharusnya tidak dibatasi oleh kerumitan teknis atau batasan ukuran file yang tidak perlu.</p>
+        
+        <h2>Misi Kami</h2>
+        <p>Misi kami adalah menjadi jembatan antara pengguna dan data mereka, memastikan setiap file, baik itu dokumen pekerjaan, foto keluarga, maupun video proyek, dapat diunggah, disimpan, dan dibagikan dengan integritas dan kecepatan tinggi.</p>
+
+        <h2>Nilai Kami</h2>
+        <ul>
+            <li><strong>Keamanan Data:</strong> Kami mengutamakan perlindungan berkas Anda.</li>
+            <li><strong>Transparansi:</strong> Kami berkomitmen untuk kebijakan yang jelas dan mudah dipahami.</li>
+            <li><strong>Aksesibilitas:</strong> Platform kami dirancang agar mudah digunakan oleh siapa saja, di mana saja.</li>
+        </ul>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 FileShare Pro.</p>
+        <p><a href="{{ url_for('privacy') }}">Kebijakan Privasi</a> | <a href="mailto:juandaary8@gmail.com">Kontak Kami</a></p>
+    </footer>
+</body>
+</html>

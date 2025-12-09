@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>404 - Halaman Tidak Ditemukan</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">FileShare Pro</div>
+            <ul>
+                <li><a href="{{ url_for('index') }}">Beranda</a></li>
+                <li><a href="{{ url_for('about') }}">Tentang Kami</a></li>
+                <li><a href="{{ url_for('faq') }}">FAQ</a></li>
+                <li><a href="{{ url_for('support') }}">Dukungan</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1 style="color: #dc3545;">404 - Halaman Tidak Ditemukan</h1>
+        <p>Mohon maaf, berkas atau halaman yang Anda cari tidak dapat ditemukan.</p>
+        <p>Kemungkinan penyebab:</p>
+        <ul>
+            <li>Tautan yang Anda ikuti sudah usang atau salah.</li>
+            <li>Berkas telah dihapus dari server kami.</li>
+        </ul>
+        <a href="{{ url_for('index') }}" class="download-button">
+            <button style="background-color: #007bff; padding: 10px 20px;">Kembali ke Beranda</button>
+        </a>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 FileShare Pro.</p>
+        <p><a href="{{ url_for('privacy') }}">Kebijakan Privasi</a> | <a href="mailto:juandaary8@gmail.com">Kontak Kami</a></p>
+    </footer>
+</body>
+</html>

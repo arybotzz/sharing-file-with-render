@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Lihat Media: {{ file_info.name }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        .media-container {
+            max-width: 800px;
+            margin: 20px auto;
+            background: #222;
+            padding: 10px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        .media-container img, .media-container video {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+            border-radius: 4px;
+        }
+        .download-action {
+            margin-top: 20px;
+        }
+        .file-details h2 { color: #343a40; }
+        .file-details p { color: #495057; }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">FileShare Pro</div>
+            <ul>
+                <li><a href="{{ url_for('index') }}">Beranda</a></li>
+                <li><a href="{{ url_for('about') }}">Tentang Kami</a></li>
+                <li><a href="{{ url_for('faq') }}">FAQ</a></li>
+                <li><a href="{{ url_for('support') }}">Dukungan</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1>{{ file_info.name }}</h1>
+        <div class="media-container">
+            {% if file_info.file_type == 'image' %}
+                <img src="{{ file_info.resource_url }}" alt="{{ file_info.name }}" title="File Publik">
+            {% elif file_info.file_type == 'video' %}
+                <video controls style="width: 100%;">
+                    <source src="{{ file_info.resource_url }}" type="video/mp4">
+                    Browser Anda tidak mendukung tag video.
+                </video>
+            {% else %}
+                <p style="color: white;">Tidak ada pratinjau tersedia.</p>
+            {% endif %}
+        </div>
+        
+        <div class="file-details">
+            <h2>Informasi File</h2>
+            <p><strong>Ukuran:</strong> {{ file_info.size }}</p>
+            <p><strong>Diunggah:</strong> {{ file_info.uploaded_at }}</p>
+            
+            <div class="download-action">
+                <a href="{{ file_info.download_url }}">
+                    <button class="download-button" style="background-color: #dc3545; color: white;">Unduh File</button>
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 FileShare Pro.</p>
+        <p><a href="{{ url_for('privacy') }}">Kebijakan Privasi</a> | <a href="mailto:juandaary8@gmail.com">Kontak Kami</a></p>
+    </footer>
+</body>
+</html>

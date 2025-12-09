@@ -1,0 +1,181 @@
+/* static/style.css - Tampilan Profesional */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    color: #343a40;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 15px 20px;
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #007bff;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #495057;
+    margin-left: 20px;
+    padding: 5px 10px;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #007bff;
+}
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+
+h1 {
+    color: #007bff;
+    border-bottom: 1px solid #e9ecef;
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+}
+
+.upload-form input[type="file"], .upload-form button {
+    margin: 10px 0;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ced4da;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.upload-form button, .download-button button {
+    background-color: #28a745; 
+    color: white;
+    cursor: pointer;
+    border: none;
+    transition: background-color 0.3s;
+    font-weight: bold;
+}
+
+.upload-form button:hover, .download-button button:hover {
+    background-color: #218838;
+}
+
+.result-box.success {
+    margin-top: 20px;
+    padding: 15px;
+    border: 1px solid #28a745;
+    border-radius: 6px;
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.result-box.error {
+    margin-top: 20px;
+    padding: 15px;
+    border: 1px solid #dc3545;
+    border-radius: 6px;
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+.result-box input[type="text"] {
+    width: 70%;
+    padding: 10px;
+    margin-right: 10px;
+    border: 1px solid #ced4da;
+    background-color: #fff;
+}
+
+.result-box button, .donate-button {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.result-box button:hover, .donate-button:hover {
+    background-color: #0056b3;
+}
+
+.contribute-box {
+    margin-top: 30px;
+    padding: 20px;
+    border: 1px dashed #ffc107;
+    border-radius: 6px;
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.file-details {
+    text-align: left;
+    margin-top: 30px;
+    padding: 20px;
+    border: 1px solid #ced4da;
+    border-radius: 8px;
+    display: inline-block;
+    width: 100%;
+}
+
+.file-details h2 {
+    color: #343a40;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.file-details p {
+    margin: 8px 0;
+}
+
+.download-button {
+    margin-top: 20px;
+    display: block;
+    width: 100%;
+}
+
+.download-button button {
+    width: 100%;
+    padding: 15px;
+    font-size: 1.2em;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #343a40;
+    color: #f8f9fa;
+    margin-top: 40px;
+}
+
+footer a {
+    color: #ffc107;
+    text-decoration: none;
+}

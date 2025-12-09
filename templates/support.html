@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Dukungan Pelanggan - FileShare Pro</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">FileShare Pro</div>
+            <ul>
+                <li><a href="{{ url_for('index') }}">Beranda</a></li>
+                <li><a href="{{ url_for('about') }}">Tentang Kami</a></li>
+                <li><a href="{{ url_for('faq') }}">FAQ</a></li>
+                <li><a href="{{ url_for('support') }}">Dukungan</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container" style="text-align: left;">
+        <h1>Pusat Bantuan dan Dukungan</h1>
+        <p>Tim dukungan kami siap membantu Anda. Sebelum menghubungi kami, mohon periksa halaman FAQ untuk solusi cepat atas masalah umum.</p>
+
+        <h2>Saluran Bantuan</h2>
+        <ul>
+            <li><strong>Email Dukungan Teknis:</strong> <a href="mailto:juandaary8@gmail.com">support@filesharepro.com</a> (Respons dalam 1x24 jam)</li>
+            <li><strong>Pertanyaan Umum:</strong> Kunjungi halaman <a href="{{ url_for('faq') }}">FAQ</a> kami.</li>
+        </ul>
+
+        <h2>Laporkan Masalah</h2>
+        <p>Jika Anda menemukan tautan yang rusak, konten yang melanggar, atau masalah keamanan lainnya, segera kirimkan email ke alamat di atas dengan menyertakan tautan berkas dan deskripsi detail masalah. Kami akan segera menindaklanjuti laporan Anda.</p>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 FileShare Pro.</p>
+        <p><a href="{{ url_for('privacy') }}">Kebijakan Privasi</a> | <a href="mailto:juandaary8@gmail.com">Kontak Kami</a></p>
+    </footer>
+</body>
+</html>

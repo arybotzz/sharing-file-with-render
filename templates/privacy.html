@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Kebijakan Privasi - FileShare Pro</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">FileShare Pro</div>
+            <ul>
+                <li><a href="{{ url_for('index') }}">Beranda</a></li>
+                <li><a href="{{ url_for('about') }}">Tentang Kami</a></li>
+                <li><a href="{{ url_for('faq') }}">FAQ</a></li>
+                <li><a href="{{ url_for('support') }}">Dukungan</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container" style="text-align: left;">
+        <h1>Kebijakan Privasi</h1>
+        <p>Di FileShare Pro, privasi Anda adalah prioritas utama kami. Kebijakan ini menjelaskan bagaimana kami mengumpulkan, menggunakan, dan melindungi informasi Anda.</p>
+
+        <h2>Informasi yang Kami Kumpulkan</h2>
+        <p>Kami hanya mengumpulkan data yang minimal yang diperlukan untuk operasional layanan, seperti alamat IP untuk pencegahan penyalahgunaan dan metadata file (nama file, ukuran) untuk keperluan pengelolaan server. Kami tidak memonitor atau mengakses konten file Anda.</p>
+
+        <h2>Keamanan Berkas</h2>
+        <p>Semua berkas diunggah melalui koneksi aman. Berkas Anda disimpan secara anonim dengan nama berkas unik, dan hanya dapat diakses oleh siapa pun yang memiliki tautan berbagi unik tersebut.</p>
+
+        <h2>Penggunaan Cookies</h2>
+        <p>Kami menggunakan *cookies* standar untuk fungsi esensial (seperti sesi) dan analitik sederhana untuk memahami penggunaan *website*. Anda dapat menonaktifkan *cookies* melalui pengaturan peramban Anda.</p>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 FileShare Pro.</p>
+        <p><a href="{{ url_for('privacy') }}">Kebijakan Privasi</a> | <a href="mailto:juandaary8@gmail.com">Kontak Kami</a></p>
+    </footer>
+</body>
+</html>
